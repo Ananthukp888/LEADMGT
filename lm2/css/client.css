@@ -1,0 +1,10 @@
+.hero { background: linear-gradient(#2196f3 50%, #f8fafc 100%); color: #fff; padding: 2rem; }
+.gallery { display: flex; gap: 16px; margin: 1rem 0; }
+.work-img { width: 180px; height: 120px; object-fit: cover; border-radius: 5px; transition: transform .3s; }
+.work-img:hover { transform: scale(1.07); box-shadow: 0 2px 8px rgba(33,150,243,.15);}
+.reviews { margin: 1.5rem 0; }
+.review { display: flex; align-items: center; gap: 6px; margin-bottom: 5px;}
+.contact-info { margin-bottom: 1rem; background: #fff; border-radius: 4px; padding: 0.5rem 1rem; }
+.actions { display: flex; gap: 12px; margin: 1rem 0; }
+#company-details { animation: fadein 1s; background: #fff; padding: 1rem; border-radius: 7px; max-width: 600px;}
+@keyframes fadein { from { opacity:0; } to { opacity:1; } }

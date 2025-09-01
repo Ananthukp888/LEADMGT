@@ -1,0 +1,5 @@
+.dashboard { background: #e3f2fd; border-radius: 7px; padding: 1rem;}
+#lead-list { display: grid; grid-template-columns: 1fr 1fr; gap: 10px;}
+.lead-card { background: #fff; border: 1px solid #bbb; border-radius: 5px; padding: 1rem;}
+.lead-card.selected { outline: 2px solid #2196f3;}
+#lead-details { background: #fff; padding: 1rem; border-radius: 7px; margin-top: 1rem;}

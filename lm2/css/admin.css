@@ -1,0 +1,8 @@
+.admin-dashboard { background: #e8f5e9; border-radius: 7px; padding: 1rem;}
+#admin-leads { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 11px;}
+.admin-lead-card { background: #fff; border: 1px solid #bbb; border-radius: 5px; padding: 1rem;}
+.status-badge { border-radius: 2px; padding: 2px 7px; font-size: 0.8em;}
+.status-new { background: #ffd700;}
+.status-inprogress { background: #90caf9;}
+.status-confirmed { background: #8bc34a;}
+.status-archived { background: #bdbdbd;}
